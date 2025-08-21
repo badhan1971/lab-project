@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+
+.body {
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.go {
+  position: relative;
+  z-index: 10; /* 👈 ensures button stays clickable */
+}
+
+.go h1 {
+  margin-top: 100px;
+  margin-bottom: 30px;
+  color: #CFFFE2;
+}
+
+.go a {
+  text-decoration: none; 
+  font-weight: 600; 
+  color: #2575fc; 
+  padding: 10px 20px; 
+  border-radius: 6px; 
+  transition: 0.3s; 
+  background: #CFFFE2; 
+  font-size: 18px;
+}
+
+.go a:hover {
+  color: black;
+  background: #ffcc33;
+}

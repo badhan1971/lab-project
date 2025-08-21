@@ -1,0 +1,5 @@
+/* Responsive */
+@media (max-width: 768px) {
+  .flex-div { flex-direction: column; text-align: center; }
+  .nav-links { flex-wrap: wrap; justify-content: center; }
+}

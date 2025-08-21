@@ -1,0 +1,112 @@
+/* Font & Base Styles */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+body { 
+  font-family: "Poppins", sans-serif; 
+  background-color: #f9f9f9; 
+  color: #333; 
+  line-height: 1.6;
+}
+img { 
+  max-width: 100%; 
+  height: auto; 
+  border-radius: 8px; 
+}
+
+/* Common Classes */
+.container { width: 90%; max-width: 1150px; margin: auto; }
+.padding-both { padding: 40px 0; }
+.flex-div { display: flex; align-items: center; gap: 20px; }
+.space-between { justify-content: space-between; }
+.half-div { flex: 1; }
+.shadow { box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+
+/* Header */
+header { background: linear-gradient(135deg, #6a11cb, #2575fc); color: white; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+.site-name { font-size: 1.6rem; font-weight: 700; }
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links a { text-decoration: none; font-weight: 600; color: white; padding: 8px 12px; border-radius: 4px; transition: background 0.3s; }
+.nav-links a:hover { background: rgba(255,255,255,0.15); }
+.highlight-btn { background: #ffd166; color: #000; }
+
+/* Banner */
+.banner-section { background: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover; color: white; }
+.banner-section p { background: rgba(0,0,0,0.5); padding: 15px; border-radius: 8px; }
+.intro-heading { font-size: 2rem; margin-bottom: 15px; }
+
+/* Sections */
+.content-section { padding: 50px 0; }
+.bg-light { background-color: #f5f5f5; }
+.content-section h2 { margin-bottom: 20px; color: #2575fc; }
+
+/* Portfolio */
+.portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.portfolio-card { background: #fff; border-radius: 8px; padding: 15px; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; }
+.portfolio-card:hover { transform: translateY(-5px); box-shadow: 0 6px 20px rgba(0,0,0,0.15); }
+.p-links{ list-style: none;}
+.p-links a {text-decoration: none; font-weight: 600; color:#2575fc ; padding: 8px 12px; border-radius: 4px; transition: background 0.3s; }
+.p-links a:hover{color: black }
+/* Contact */
+.contact-design { text-align: center; margin-bottom: 20px; }
+.custom-div-area { background: url('https://www.toptal.com/designers/subtlepatterns/uploads/dot-grid.png'); padding: 50px 0; }
+.custom-form-area { background: rgba(255,255,255,0.95); padding: 20px; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+.custom-form-area input, .custom-form-area textarea { width: 100%; border: 1px solid #ddd; border-radius: 5px; padding: 12px; margin-top: 8px; font-size: 15px; }
+.red-button { background: #e63946; color: white; border: none; padding: 12px 20px; border-radius: 5px; margin-top: 20px; cursor: pointer; transition: background 0.3s; }
+.red-button:hover { 
+  background: black; }
+
+/* Footer */
+footer { background: #222; color: #ccc; padding: 20px 0; text-align: center; }
+
+
+
+
+
+
+/* Scroll reveal animation */
+.hidden {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mobile menu styles */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.show-menu {
+  display: flex !important;
+}
+
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: block;
+    margin-right: 10px;
+  }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+  }
+}
+
+
+

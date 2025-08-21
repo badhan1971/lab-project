@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Professor Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+  <script src="https://kit.fontawesome.com/8ca1d4a89e.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+
+</head>
+<body>
+  <!-- Header -->
+  <header class="padding-both">
+    <div class="container flex-div space-between">
+      <h1 class="site-name">Professor Portfolio</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#performance">Performance</a></li>
+          <li><a href="#youtube">YouTube</a></li>
+          <li><a href="#contact" class="highlight-btn">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner Section -->
+  <section class="banner-section padding-both">
+    <div class="container flex-div">
+      <div class="half-div">
+        <img src="./pic/Flagstaff-Sedona-Real-Estate-Photographer_1025-1-683x1024.webp" alt="Professor Photo" class="responsive-img shadow" />
+      </div>
+      <div class="half-div">
+        <h2 class="intro-heading">Shaping Future Minds</h2>
+        <p>
+          I am dedicated to fostering critical thinking, innovation, and problem-solving
+          in my students. Through interactive teaching and real-world applications,
+          I prepare learners to excel in the modern workforce.
+        </p>
+        <p>
+          My approach combines technology, collaboration, and industry case studies,
+          ensuring each student’s unique potential is maximized.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!--philosophy Sections -->
+  <section id="philosophy" class="content-section">
+    <div class="container">
+      <h2>Teaching Philosophy</h2>
+      <p>
+        My teaching philosophy revolves around fostering critical thinking, problem-solving,
+        and lifelong learning. Education should be interactive, practical, and tailored
+        to each student's strengths.
+      </p>
+    </div>
+  </section>
+  <!--Experience Sections -->
+  <section id="experience" class="content-section bg-light">
+    <div class="container">
+      <h2>Teaching Experience</h2>
+      <ul>
+        <li>Professor of Computer Science – University of Technology (2015–Present)</li>
+        <li>Visiting Lecturer – MIT OpenCourseWare Program (2012–2015)</li>
+        <li>Assistant Professor – State University (2009–2012)</li>
+      </ul>
+    </div>
+  </section>
+  <!--Education Sections -->
+  <section id="education" class="content-section">
+    <div class="container">
+      <h2>Education & Training</h2>
+      <ul>
+        <li>Ph.D. in Artificial Intelligence – Stanford University (2009)</li>
+        <li>M.S. in Computer Science – UC Berkeley (2006)</li>
+        <li>B.S. in Software Engineering – University of Michigan (2004)</li>
+        <li>Certified Data Science Instructor – Coursera & edX</li>
+      </ul>
+    </div>
+  </section>
+  <!--portfolio Sections -->
+  <section id="portfolio" class="content-section bg-light">
+    <div class="container">
+      <h2>Teaching Portfolio</h2>
+      <p>Some key teaching resources and projects:</p>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <img src="./pic/robot-teacher-classroom.jpg" alt="Course Material" />
+          <h3 class="p-links">
+            <li><a href="https://www.geeksforgeeks.org/artificial-intelligence/artificial-intelligence/">AI for Beginners</a></li>
+          </h3>
+          
+          <p>Introductory course covering AI concepts, tools, and ethics.</p>
+        </div>
+        <div class="portfolio-card">
+          <img src="./pic/machin learn.jpg" alt="Project" />
+          
+          <h3 class="p-links">
+            <li><a href="https://www.geeksforgeeks.org/machine-learning/machine-learning/">Machine Learning Lab</a></li>
+          </h3>
+          <p>Hands-on ML course with Python, TensorFlow, and real datasets.</p>
+        </div>
+        <div class="portfolio-card">
+          <img src="./pic/research.jpg" alt="Seminar" />
+          
+          <h3 class="p-links">
+            <li><a href="https://researchseminars.org/">Research Seminar</a></li>
+          </h3>
+          <p>Graduate research program focusing on AI ethics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--perfomance Sections -->
+  <section id="performance" class="content-section">
+    <div class="container">
+      <h2>Performance Portfolio</h2>
+      <ul>
+        <li>2023 – “Best Educator” by University Senate.</li>
+        <li>95% student satisfaction rate in evaluations.</li>
+        <li>Mentored 50+ successful research projects.</li>
+      </ul>
+    </div>
+  </section>
+  <!--youtube Sections -->
+  <section id="youtube" class="content-section bg-light">
+    <div class="container">
+      <h2>YouTube Channel</h2>
+      <p>Lectures, tutorials, and tech tips for students worldwide.</p>
+      <iframe width="100%" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>
+  <!--contact Sections -->
+  <section id="contact" class="custom-div-area container padding-both">
+    <div class="flex-div">
+      <div class="half-div custom-image-area">
+        <img src="./pic/Research Seminar.jpg" alt="Contact" class="responsive-img shadow" />
+      </div>
+      <div class="half-div custom-form-area">
+        <h1 class="contact-design">Contact Me</h1>
+        <form action="#" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Email" required />
+          <input type="text" name="subject" placeholder="Subject" />
+          <textarea name="message" placeholder="Message..." cols="30" rows="8" required></textarea>
+          <button type="submit" class="red-button">Submit</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Dr. John Anderson | All Rights Reserved</p>
+    </div>
+  </footer>
+</body>
+</html>
