@@ -50,6 +50,21 @@ header { background: linear-gradient(135deg, #6a11cb, #2575fc); color: white; bo
 .p-links{ list-style: none;}
 .p-links a {text-decoration: none; font-weight: 600; color:#2575fc ; padding: 8px 12px; border-radius: 4px; transition: background 0.3s; }
 .p-links a:hover{color: black }
+
+/*cv */
+.ho { text-align: center; margin-bottom: 20px;  }
+.ho h2 { color:#2575fc ;}
+.ho a {text-decoration: none; 
+  font-weight: 600; 
+  color: black; 
+  padding: 10px 20px; 
+  border-radius: 6px; 
+  transition: 0.3s; 
+  background: #CFFFE2; 
+  font-size: 18px; }
+
+.ho a:hover {   color: black; background: #ffcc33;}
+
 /* Contact */
 .contact-design { text-align: center; margin-bottom: 20px; }
 .custom-div-area { background: url('https://www.toptal.com/designers/subtlepatterns/uploads/dot-grid.png'); padding: 50px 0; }

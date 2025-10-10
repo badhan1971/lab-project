@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Maker</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+    .cv-container {
+      max-width: 600px;
+      margin: 50px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #2575fc;
+      margin-bottom: 25px;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      font-size: 15px;
+    }
+    button {
+      width: 100%;
+      background: #2575fc;
+      color: white;
+      border: none;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #6a11cb;
+    }
+    .view-btn {
+      display: block;
+      text-align: center;
+      margin-top: 15px;
+      text-decoration: none;
+      color: #2575fc;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cv-container">
+    <h1>🧾 Create Your CV</h1>
+    <form action="generate_cv.php" method="POST" enctype="multipart/form-data">
+      <label>Name</label>
+      <input type="text" name="name" required>
+
+      <label>Email</label>
+      <input type="email" name="email" required>
+
+      <label>Phone</label>
+      <input type="text" name="phone" required>
+
+      <label>Profile Picture</label>
+      <input type="file" name="image" accept="image/*" required>
+
+      <label>Skills</label>
+      <textarea name="skills" rows="3" required></textarea>
+
+      <label>Experience</label>
+      <textarea name="experience" rows="4" required></textarea>
+
+      <label>Select CV Style</label>
+      <select name="style" required>
+        <option value="cv-style1">Professional Blue</option>
+        <option value="cv-style2">Classic Border</option>
+        <option value="cv-style3">Minimal Gray</option>
+      </select>
+
+      <button type="submit">Generate CV</button>
+    </form>
+
+    <a href="view_cvs.php" class="view-btn">📁 View All CVs</a>
+  </div>
+
+  <script>
+    document.querySelector("form").addEventListener("submit", () => {
+      alert("📤 Generating your CV...");
+    });
+  </script>
+
+</body>
+</html>
