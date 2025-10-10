@@ -1,5 +1,157 @@
-/* Responsive */
+/* -------------------- */
+/* 📱 RESPONSIVE DESIGN */
+/* -------------------- */
+
+/* সাধারণভাবে ছোট স্ক্রিনে layout adjust হবে */
+@media (max-width: 1024px) {
+  .flex-div {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .half-div img {
+    width: 80%;
+    margin: auto;
+  }
+
+  .banner-section p {
+    background: rgba(0, 0, 0, 0.6);
+  }
+}
+
+/* Tablet size */
 @media (max-width: 768px) {
-  .flex-div { flex-direction: column; text-align: center; }
-  .nav-links { flex-wrap: wrap; justify-content: center; }
+  /* Header section */
+  header {
+    text-align: center;
+  }
+
+  .site-name {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+    display: block;
+  }
+
+  .nav-toggle {
+    display: block;
+    margin-right: 10px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.6rem;
+    cursor: pointer;
+  }
+
+  .show-menu {
+    display: flex !important;
+  }
+
+  /* Banner & Content Sections */
+  .banner-section .flex-div {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .banner-section img {
+    width: 70%;
+    margin-bottom: 15px;
+  }
+
+  .intro-heading {
+    font-size: 1.6rem;
+  }
+
+  .content-section h2 {
+    font-size: 1.5rem;
+  }
+
+  /* Portfolio Grid */
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Contact section */
+  .custom-div-area .flex-div {
+    flex-direction: column;
+  }
+
+  .custom-form-area {
+    width: 100%;
+  }
+
+  .custom-image-area img {
+    width: 80%;
+    margin: auto;
+  }
+
+  /* Footer */
+  footer {
+    font-size: 14px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+
+  .banner-section {
+    padding: 30px 0;
+  }
+
+  .intro-heading {
+    font-size: 1.3rem;
+  }
+
+  .portfolio-card {
+    padding: 10px;
+  }
+
+  .portfolio-card img {
+    width: 100%;
+  }
+
+  .cv-container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  input, textarea, select {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 15px;
+  }
+
+  .ho h2 {
+    font-size: 1.4rem;
+  }
+
+  .ho a {
+    font-size: 16px;
+    padding: 8px 15px;
+  }
+
+  iframe {
+    height: 200px;
+  }
 }
